@@ -1,0 +1,41 @@
+# Troubleshooting
+
+## Text Extractor can't be turned on
+
+**Turn on** needs your password (your desktop asks for it in its own window) and your distribution's package manager. If you closed the password window, press **Turn on** again. On a distribution Archtoys doesn't know, or a read-only one, install the package `tesseract` (often `tesseract-ocr`) yourself and press **Check again**. Archtoys needs Tesseract 4.1 or newer.
+
+## My desktop asks for permission the first time
+
+That's expected on Wayland. Archtoys asks your desktop for permission to take a screenshot (for picking) and to register a shortcut (for the hotkey). Allow both once.
+
+## The hotkey doesn't work on Wayland
+
+On Wayland, the hotkey belongs to your desktop's shortcut system (the GlobalShortcuts portal): the first time, your desktop asks you to confirm it. After that, Archtoys' settings show the shortcut your desktop actually uses, with a **Change in System Settings** button (on KDE: **System Settings → Keyboard → Shortcuts → Archtoys**). Older desktops without that portal use a fallback that only works while an X11 app has focus.
+
+To force the fallback, start Archtoys with:
+
+```bash
+ARCHTOYS_HOTKEY_BACKEND=x11 archtoys
+```
+
+On GNOME before 48 there is no shortcut portal: add your own shortcuts (see [Desktop support](Desktop-Support)).
+
+## No magnifier on Wayland with several monitors
+
+The freeze frame shows one screenshot across all your monitors. If your desktop's screenshot doesn't line up with the monitors (an unusual layout or scaling), Archtoys falls back to the desktop's built-in color picker: it still picks the right color, but without the live preview. Run `archtoys` from a terminal to see why, and please **Report a problem** with that line.
+
+## The update didn't work
+
+The dialog says why. The usual reasons:
+
+- **The password wasn't given:** press **Update** again.
+- **"isn't in your package source yet":** Fedora's and the AUR's builds can come a little after the release. Try again later.
+- **No internet:** the check and the update need GitHub.
+
+**Release page** always works: download the new version from there. See [Updates](Updates).
+
+## Something else is wrong
+
+Open **Settings** and click **Report a problem**. It opens a new GitHub issue with your version, how it was installed, your distro, desktop and the picker and hotkey methods already filled in, so you only describe what's broken. Archtoys sends nothing itself, and no file paths, user names or colors are included.
+
+Running `archtoys` from a terminal also prints which picker and hotkey method it's using, and why it fell back if it did.

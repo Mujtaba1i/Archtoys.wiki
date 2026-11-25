@@ -1,0 +1,43 @@
+# Using Archtoys
+
+Each toy has its own hotkey and works from anywhere. Archtoys lives in the tray and can start on login.
+
+## Everywhere in Archtoys
+
+| To                                  | Do                                                                                   |
+| ----------------------------------- | ------------------------------------------------------------------------------------ |
+| Switch toys, open Settings or About | The sidebar: click ☰ to keep it open, or rest the mouse on ☰                         |
+| Change a hotkey, the theme, startup | **Settings**, at the bottom of the sidebar                                           |
+| Move the window                     | Drag the bar at the top (handy when your desktop shows no title bar)                 |
+| Start with your desktop             | **Settings → Start on login** (it starts in the tray)                                |
+| Keep it running when you close it   | **Settings → Minimize to tray on close**                                             |
+| Check for a new version             | **Settings → Check for updates → Check now** (see [Updates](Updates))               |
+| Report a problem                    | **Settings → Report a problem**                                                      |
+
+## Hotkeys
+
+| Toy | Hotkey |
+| --- | --- |
+| [Color Picker](Color-Picker) | `Ctrl+Super+C` |
+| [Text Extractor](Text-Extractor) | `Ctrl+Super+T` |
+| [Screen Ruler](Screen-Ruler) | `Ctrl+Super+M` |
+| [Screenshot to clipboard](Micro-toys) | `Ctrl+Super+S` (once switched on) |
+
+On Wayland your desktop owns the hotkeys: Settings shows the one it really uses, with **Change in System Settings**. See [Troubleshooting](Troubleshooting) if one doesn't work.
+
+## From a terminal
+
+| Command | Does |
+| --- | --- |
+| `archtoys` | Starts Archtoys, or shows it if it's already running (one copy at a time) |
+| `archtoys --minimized` | Starts in the tray |
+| `archtoys --pick` | Picks a color |
+| `archtoys --extract` | Extracts text |
+| `archtoys --measure` | Measures |
+| `archtoys --screenshot` | Screenshot to clipboard |
+| `archtoys --update` | Updates Archtoys (`--dry-run` only shows what it would do) |
+| `archtoys --version` | Prints the version |
+
+`--pick`, `--extract`, `--measure` and `--screenshot` start Archtoys if it isn't running, so they also work as your own desktop shortcuts.
+
+Running `archtoys` from a terminal also prints which picker and hotkey method it's using, and why it fell back if it did.
