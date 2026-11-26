@@ -35,6 +35,7 @@ On Wayland your desktop owns the hotkeys: Settings shows the one it really uses,
 | `archtoys --extract` | Extracts text |
 | `archtoys --measure` | Measures |
 | `archtoys --screenshot` | Screenshot to clipboard |
+| `archtoys --resize ACTION FILES` | Image Resizer, the way the right-click menu starts it. `ACTION` is `r25`, `r50`, `r150`, `r200`, `fit1920`, `fit1280`, `png`, `jpg`, `webp`, `smaller`, `custom` or `panel` |
 | `archtoys --update` | Updates Archtoys (`--dry-run` only shows what it would do) |
 | `archtoys --version` | Prints the version |
 

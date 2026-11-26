@@ -13,12 +13,13 @@ Archtoys is growing into a **PowerToys-style toolkit for Linux**, one tool at a 
 - [x] **Font finder** in Text Extractor: which font a text is in, and its size (v0.7.5)
 - [x] **Micro-toys**: small hotkey helpers, starting with Screenshot to clipboard (v0.8.0)
 - [x] **Updates from inside Archtoys**, the way you installed it (v0.8.1)
+- [x] **Awake**: keep your computer from sleeping for as long as you choose (v0.9.0)
+- [x] **Image Resizer**, a Micro-toy: resize and convert pictures from the file manager's right-click menu (v0.9.0)
+- [x] **An APT repository** for Debian and Ubuntu (v0.9.0)
 
 ## Next
 
-- [ ] **Awake** (v0.9.0): keep your computer from sleeping for as long as you choose, with the screen on or only the computer, from its page or the tray
-- [ ] **Image Resizer** (v0.9.0), a Micro-toy: right-click pictures in your file manager to resize them or change their format
-- [ ] **More places to install from** (v0.9.x): an APT repository for Debian and Ubuntu, AppImageHub, and Flathub if its sandbox lets the toys work
+- [ ] **Flathub** (v0.9.1)
 
 ## Later
 

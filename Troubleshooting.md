@@ -34,6 +34,14 @@ The dialog says why. The usual reasons:
 
 **Release page** always works: download the new version from there. See [Updates](Updates).
 
+## Image Resizer isn't in the right-click menu
+
+- Check it's on, on Home (Micro-toys).
+- **Thunar** reads its menu when it starts: close every Thunar window (or run `thunar -q`) and open it again.
+- **Nautilus** puts it under **Scripts**.
+- **Dolphin** needs the file to be allowed to run: Archtoys sets that, but if you copied it yourself, run `chmod +x ~/.local/share/kio/servicemenus/archtoys-image-resizer.desktop`.
+- Turning it off and on again writes the menu entries again.
+
 ## Something else is wrong
 
 Open **Settings** and click **Report a problem**. It opens a new GitHub issue with your version, how it was installed, your distro, desktop and the picker and hotkey methods already filled in, so you only describe what's broken. Archtoys sends nothing itself, and no file paths, user names or colors are included.

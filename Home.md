@@ -8,7 +8,7 @@ The [README](https://github.com/Mujtaba1i/Archtoys#readme) is the short tour. He
 
 ## Getting started
 
-- **[Install](Install)**: Fedora, Arch, Debian and Ubuntu, or the AppImage on any distribution
+- **[Install](Install)**: Fedora, Arch, Debian and Ubuntu (an APT repository), or the AppImage on any distribution
 - **[Using Archtoys](Using-Archtoys)**: the sidebar, Settings, the tray and the terminal commands
 - **[Updates](Updates)**: how Archtoys tells you about a new version and updates itself
 
@@ -19,7 +19,8 @@ The [README](https://github.com/Mujtaba1i/Archtoys#readme) is the short tour. He
 | **[Color Picker](Color-Picker)** | Pick any pixel, see it magnified and named, find colors by name, copy them in the format you need | `Ctrl+Super+C` |
 | **[Text Extractor](Text-Extractor)** | Copy the text in any part of the screen, and find which font it's in | `Ctrl+Super+T` |
 | **[Screen Ruler](Screen-Ruler)** | Measure anything on screen: a box, the space around a point, a width or a height | `Ctrl+Super+M` |
-| **[Micro-toys](Micro-toys)** | Small helpers that are just a hotkey, like Screenshot to clipboard | `Ctrl+Super+S` |
+| **[Awake](Awake)** | Keep your computer from sleeping for as long as you choose | from the tray |
+| **[Micro-toys](Micro-toys)** | Small helpers: Screenshot to clipboard, and Image Resizer in your file manager's right-click menu | `Ctrl+Super+S`, right-click |
 
 ## When something's wrong
 

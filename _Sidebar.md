@@ -9,6 +9,7 @@
 - [Color Picker](Color-Picker)
 - [Text Extractor](Text-Extractor)
 - [Screen Ruler](Screen-Ruler)
+- [Awake](Awake)
 - [Micro-toys](Micro-toys)
 
 **Help**

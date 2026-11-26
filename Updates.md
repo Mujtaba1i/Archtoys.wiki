@@ -22,6 +22,7 @@ While it updates, the bubble shows the progress, and clicking it shows the steps
 | **AUR** `archtoys` | Asks for your password, builds the new version from source (as you, never as root), then installs it with pacman. Takes a few minutes. |
 | **AUR** `archtoys-bin` | The same steps with the ready-made build. Takes seconds. |
 | **Fedora** (COPR) | Asks for your password, then `dnf upgrade archtoys`. |
+| **APT repository** | Asks for your password, then `apt-get update` and `apt-get install --only-upgrade archtoys`. apt checks the signature. |
 | **.deb** | Asks for your password, downloads the new .deb, checks it against the release's `SHA256SUMS`, installs it, and deletes the download. |
 | **AppImage** | Downloads the new AppImage next to the old one, checks it the same way, and puts it in its place. No password, the file is yours. |
 | Tarball, or built yourself | **Open the download page** takes you to the release. |
