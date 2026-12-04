@@ -6,7 +6,7 @@ Since v0.8.1, Archtoys tells you when a new version is out and can update itself
 
 A few seconds after Archtoys starts, and then once a day while it runs. It asks GitHub for the newest release, nothing else. With no update, no internet or any error, it shows nothing and does nothing.
 
-When there is one, **Update available** shows at the top right of the window. Click it to see what's new, then:
+When there is one, **Update available** shows in the sidebar, above Settings. Click it to see what's new in every version since yours, then:
 
 - **Update**: updates now (see below).
 - **Release page**: opens the new release on GitHub.
@@ -34,7 +34,7 @@ Archtoys asks your package manager which package owns it, so it never guesses ho
 **Settings → Check for updates**
 
 - The switch turns the daily check on or off.
-- **Check now** asks right away, even with the switch off or a version skipped, and says "You're up to date" when you are.
+- **Check now** asks right away, even with the switch off or a version skipped, and says "You're up to date" when you are. GitHub allows 60 asks an hour from one internet address: when it's limiting them, Archtoys reads GitHub's release page instead.
 
 ## From a terminal
 

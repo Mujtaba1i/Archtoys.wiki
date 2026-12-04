@@ -10,6 +10,7 @@
 - [Text Extractor](Text-Extractor)
 - [Screen Ruler](Screen-Ruler)
 - [Awake](Awake)
+- [FancyZones](FancyZones)
 - [Micro-toys](Micro-toys)
 
 **Help**

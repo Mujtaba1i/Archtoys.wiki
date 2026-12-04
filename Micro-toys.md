@@ -7,7 +7,7 @@ Micro-toys (since v0.8.0) are small helpers with no page of their own: a hotkey,
 | **Screenshot to clipboard** | Drag over an area of the screen and it's copied as a picture, never saved | `Ctrl+Super+S` |
 | **Image Resizer** | Resize and convert pictures from your file manager, many at once | right-click |
 
-![Home: the toys with their hotkeys, and the Micro-toys with their switches](https://raw.githubusercontent.com/Mujtaba1i/Archtoys/main/docs/screenshots/home.png)
+![Home: the toys with their hotkeys, and the Micro-toys with their switches](https://raw.githubusercontent.com/wiki/Mujtaba1i/Archtoys/images/home.png)
 
 ## Screenshot to clipboard
 
@@ -33,6 +33,8 @@ Select one picture or many, and right-click:
 The new pictures are saved next to the originals with `-resized` added (`beach-resized.jpg`). Anything that isn't a picture is skipped, and the summary says so: "12 resized, 1 skipped: notes.txt: not a picture". **Open the folder** shows the new pictures. **Make smaller** brings big pictures down to 2560 px on the long side and saves JPG and WebP at 80% quality.
 
 ### Custom...
+
+![Image Resizer's Custom window: size, fit, format, where to save, and what happens to each file](https://raw.githubusercontent.com/wiki/Mujtaba1i/Archtoys/images/image-resizer.png)
 
 - **Size** in pixels, percent, centimeters or inches. The chain keeps the proportions.
 - **Fit** keeps all of the picture inside the size, **Fill** fills the size and cuts the edges, **Stretch** fills it and squashes the picture.

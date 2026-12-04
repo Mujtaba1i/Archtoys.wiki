@@ -16,13 +16,12 @@ Archtoys is growing into a **PowerToys-style toolkit for Linux**, one tool at a 
 - [x] **Awake**: keep your computer from sleeping for as long as you choose (v0.9.0)
 - [x] **Image Resizer**, a Micro-toy: resize and convert pictures from the file manager's right-click menu (v0.9.0)
 - [x] **An APT repository** for Debian and Ubuntu (v0.9.0)
+- [x] **The GNOME helper**: a small GNOME extension so Archtoys does on GNOME what it does on KDE (v0.9.4)
+- [x] **FancyZones**: snap windows into layouts of zones you draw (v1.0.0)
+- [x] **A new look**: a sidebar, new fonts and icons, every page redesigned in light and dark (v1.0.0)
 
 ## Next
 
-- [ ] **Flathub** (v0.9.1)
-
-## Later
-
-- [ ] **FancyZones**: snap windows into layouts of zones you draw
+- [ ] **Flathub**
 
 Which PowerToys feature do you miss most on Linux? [Open an issue](https://github.com/Mujtaba1i/Archtoys/issues) and say so.

@@ -4,7 +4,7 @@ Measure anything on screen, the way it looks: a button, the gap between two boxe
 
 |                                 Its page                                 |                                Measuring                                 |
 | :-------------------------------------------------------------------: | :-----------------------------------------------------------------: |
-| ![The Screen Ruler's page: the Measure button, the four modes, the latest measurement drawn to scale and the history](https://raw.githubusercontent.com/Mujtaba1i/Archtoys/main/docs/screenshots/ruler-page.png) | ![The Screen Ruler measuring the space around the cursor: lines reach to the edges each way, with the size next to them](https://raw.githubusercontent.com/Mujtaba1i/Archtoys/main/docs/screenshots/ruler.png) |
+| ![The Screen Ruler's page: the Measure button, the four modes, the latest measurement drawn to scale and the history](https://raw.githubusercontent.com/wiki/Mujtaba1i/Archtoys/images/ruler-page.png) | ![The Screen Ruler measuring the space around the cursor: lines reach to the edges each way, with the size next to them](https://raw.githubusercontent.com/wiki/Mujtaba1i/Archtoys/images/ruler.png) |
 
 ## Modes
 
@@ -22,6 +22,7 @@ Measure anything on screen, the way it looks: a button, the gap between two boxe
 | Copy the size                       | Click, or `Enter`. In Bounds, drag a box, then `Enter`, `Ctrl+C` or **Copy**.                        |
 | Measure several boxes               | `Shift`-click keeps the box on the screen, then drag the next one. **Copy all** copies them all (3 at most). |
 | Move one pixel                      | The arrow keys (ten pixels with `Shift`). In Bounds they move the box.                               |
+| Fix a box in Bounds                 | Drag inside it to move it, or a corner or an edge to resize it. `Ctrl` + the arrow keys make it one pixel bigger or smaller (ten with `Shift`). |
 | Change how much a color must differ to be an edge | The scroll wheel, or the − and + buttons (**Settings → Change the tolerance with**)    |
 | Measure in cm or inches             | **Settings → Units**, when your screen reports its size (most monitors do, some projectors don't)   |
 | Measure across screens              | A measure stops at the edge of the screen it's on, so it's never bigger than that screen. With more than one screen, **Settings → Across screens** lets it go on to the next one (never bigger than your screens added up). |

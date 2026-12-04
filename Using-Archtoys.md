@@ -6,9 +6,9 @@ Each toy has its own hotkey and works from anywhere. Archtoys lives in the tray 
 
 | To                                  | Do                                                                                   |
 | ----------------------------------- | ------------------------------------------------------------------------------------ |
-| Switch toys, open Settings or About | The sidebar: click ☰ to keep it open, or rest the mouse on ☰                         |
+| Switch toys, open Settings or About | The sidebar's icons. Click the logo at the top to open all of it, with the names, and again for the icons only. |
 | Change a hotkey, the theme, startup | **Settings**, at the bottom of the sidebar                                           |
-| Move the window                     | Drag the bar at the top (handy when your desktop shows no title bar)                 |
+| Move the window                     | Drag the top of the page, next to its title (handy when your desktop shows no title bar) |
 | Start with your desktop             | **Settings → Start on login** (it starts in the tray)                                |
 | Keep it running when you close it   | **Settings → Minimize to tray on close**                                             |
 | Check for a new version             | **Settings → Check for updates → Check now** (see [Updates](Updates))               |
@@ -22,8 +22,9 @@ Each toy has its own hotkey and works from anywhere. Archtoys lives in the tray 
 | [Text Extractor](Text-Extractor) | `Ctrl+Super+T` |
 | [Screen Ruler](Screen-Ruler) | `Ctrl+Super+M` |
 | [Screenshot to clipboard](Micro-toys) | `Ctrl+Super+S` (once switched on) |
+| [FancyZones](FancyZones) | `Shift` while dragging a window, and `Win` + the arrow keys (once switched on) |
 
-On Wayland your desktop owns the hotkeys: Settings shows the one it really uses, with **Change in System Settings**. See [Troubleshooting](Troubleshooting) if one doesn't work.
+On Wayland your desktop owns the hotkeys: Settings shows the one it really uses, and **Change** opens your desktop's shortcut settings. See [Troubleshooting](Troubleshooting) if one doesn't work.
 
 ## From a terminal
 

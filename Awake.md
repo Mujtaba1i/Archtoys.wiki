@@ -4,6 +4,8 @@ Awake (since v0.9.0) keeps your computer from going to sleep for as long as you 
 
 ## Keeping it awake
 
+![Awake page: Awake is off, the lengths from 15m to 8h, infinity and Until, and Keep the screen on](https://raw.githubusercontent.com/wiki/Mujtaba1i/Archtoys/images/awake.png)
+
 Open **Awake** from the sidebar, from its row on Home, or with a click on the tray icon (a small panel opens over the tray). Then pick how long:
 
 - **15m, 30m, 1h, 2h, 4h, 8h**: that long from now.
@@ -24,7 +26,7 @@ When time is up you get a notification: "Time's up. Awake stopped. Your computer
 
 ## From the tray
 
-A click on the tray icon opens Awake's panel: the same lengths, adding time, the screen switch and **Open Archtoys**. Esc or a click elsewhere closes it. Where the desktop can't open the panel, the tray's menu has **Keep awake** with the same choices, **Add 15 minutes** and **Stop keeping awake**.
+A click on the tray icon opens Awake's panel next to the mouse: the same lengths, adding time, the screen switch and **Open Archtoys**. Esc or a click elsewhere closes it. Where the desktop can't open the panel, the tray's menu has **Keep awake** with the same choices, **Add 15 minutes** and **Stop keeping awake**.
 
 ## How it works
 

@@ -20,11 +20,12 @@ The [README](https://github.com/Mujtaba1i/Archtoys#readme) is the short tour. He
 | **[Text Extractor](Text-Extractor)** | Copy the text in any part of the screen, and find which font it's in | `Ctrl+Super+T` |
 | **[Screen Ruler](Screen-Ruler)** | Measure anything on screen: a box, the space around a point, a width or a height | `Ctrl+Super+M` |
 | **[Awake](Awake)** | Keep your computer from sleeping for as long as you choose | from the tray |
+| **[FancyZones](FancyZones)** | Cut each screen into zones and drop windows into them | `Shift` while dragging, `Super+arrows` |
 | **[Micro-toys](Micro-toys)** | Small helpers: Screenshot to clipboard, and Image Resizer in your file manager's right-click menu | `Ctrl+Super+S`, right-click |
 
 ## When something's wrong
 
-- **[Desktop support](Desktop-Support)**: what works on KDE Plasma, GNOME and X11, and how picking works on Wayland
+- **[Desktop support](Desktop-Support)**: what works on KDE Plasma, GNOME and X11, the GNOME helper, and how picking works on Wayland
 - **[Troubleshooting](Troubleshooting)**: the common questions, and how to report a problem
 
 ## Everything else
