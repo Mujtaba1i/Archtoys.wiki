@@ -12,7 +12,7 @@ Pick any pixel on any monitor, see it magnified and named, find colors by name, 
 | **The color card**<br>Your first format, big, on the color itself. Click the value to type a new one. | **[Color search](#color-search)**<br>Press `Ctrl+F` or the search button and type a name, a word like _sky_, or a code like `#FF46A2`. |
 | **Your formats, your order**<br>HEX, RGB, HSL, HSV, CMYK, HSLA, OKLCH, OKLab and HWB. Type plain numbers like `255, 70, 162`, and copying gives `rgb(255,70,162)`. | **Color names**<br>The CSS name when there is one ("Hot Pink"), otherwise the closest of ~32,000 ("≈ Barbie Pink"). |
 | **Shades and history**<br>Five shades under the card, each with its value and name, and every color you pick is kept. | **Auto copy**<br>Copies the value on the card the moment you click, without opening the window. |
-| **Color editor**<br>The pen on the middle shade opens it: drag saturation, brightness and hue, or type in your formats. Nothing changes until you press Use. | **Compare two colors**<br>Put a picked or typed color next to yours and see their contrast ratio (21 : 1 is black on white). |
+| **Color editor**<br>The pen on the middle shade opens it: drag saturation, brightness and hue, or type in your formats. Nothing changes until you press Use. | **Compare**<br>Under the shades: your color's contrast with white and with black, and whether text reads well on it. Click either one to compare with any color you like, it's remembered. In the editor, put a picked or typed color next to yours (21 : 1 is black on white). |
 | **Pixel-precise picking**<br>The arrow keys move the pick one pixel, `Enter` picks. The value next to the cursor is in your first format. | **Every monitor**<br>Pick on any of your monitors, right up to their edges, also with different scaling per monitor. |
 | **Light, dark or your desktop's theme**<br>The dot on the tray icon follows your color, and so can a soft glow behind the window (**Settings → Aurora glow**). | **The color card, solid or gradient**<br>**Settings → Color card** chooses how the picked color fills the big card. |
 
@@ -42,6 +42,7 @@ Pick any pixel on any monitor, see it magnified and named, find colors by name, 
 | Choose and reorder formats   | **Settings → Formats → Customize**: switch formats on or off, drag a row by its handle to change the order. The top one is on the color card.                       |
 | Use a shade or an old color  | Click it in the shades or the history row                                                                                                                             |
 | Edit a color, or compare two | Click the pen on the middle shade. **Compare** splits the card, **Pick** (or your hotkey) picks the second color, **Use** applies. `Esc` closes and keeps your edit.  |
+| Compare with another color   | Click white or black in **Compare**, under the shades. The editor opens on it: choose the color, then **Use**. It stays until you change it again.                     |
 | Pick from a terminal         | `archtoys --pick` (starts Archtoys if it isn't running)                                                                                                               |
 
 ## Color search

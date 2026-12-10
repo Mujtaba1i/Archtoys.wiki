@@ -46,6 +46,6 @@ The editor covers the screen you're editing, so you see the zones at their real 
 
 ## On each desktop
 
-- **KDE Plasma (Wayland):** your layouts become KWin's own tiles, so KWin does the dragging: hold `Shift` while dragging, the way KDE always has. The Snap Assistant is for GNOME and X11.
+- **KDE Plasma (Wayland):** your layouts become KWin's own tiles, so KWin does the dragging: hold `Shift` while dragging, the way KDE always has. The Snap Assistant works here too (since v1.0.1): a small KWin script tells Archtoys where you drag.
 - **GNOME:** FancyZones needs the [GNOME helper](Desktop-Support#the-gnome-helper), which follows the drag for Archtoys.
 - **X11:** works on any desktop.
