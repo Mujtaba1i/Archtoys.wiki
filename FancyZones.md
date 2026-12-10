@@ -13,7 +13,7 @@ It is off until you want it: switch on **Use FancyZones** at the top of its page
 | Drop a window on a zone | Hold `Shift` while you drag the window. The zones show, the one under the pointer lights up, and letting go puts the window there. |
 | Use another layout for just this window | Drag the window to the top of the screen: the **Snap Assistant** shows a few ready layouts, drop it on a zone of any of them |
 | Move a window to the next zone | `Win` + the arrow keys (switch it on in **How it works**. Off, they do what your desktop sets.) |
-| Turn the Snap Assistant off | **How it works → Snap Assistant**. Dragging a window to the top then does nothing more. |
+| Turn the Snap Assistant off | **How it works → Snap Assistant** (GNOME and X11). Dragging a window to the top then does nothing more. |
 | Hold another key than `Shift` | **How it works → Show the zones while holding → Change**, then press the key |
 
 | Holding `Shift` while dragging | The Snap Assistant |
@@ -47,6 +47,6 @@ The editor covers the screen you're editing, so you see the zones at their real 
 
 ## On each desktop
 
-- **KDE Plasma (Wayland):** your layouts become KWin's own tiles, so KWin does the dragging: hold `Shift` while dragging, the way KDE always has. The Snap Assistant works here too (since v1.0.1): while you drag a window, a small tab hangs at the top of the screen. Drag onto it and the layouts open there, and KWin's own outline shows where the window will go.
+- **KDE Plasma (Wayland):** your layouts become KWin's own tiles, so KWin does the dragging: hold `Shift` while dragging, the way KDE always has. The Snap Assistant comes to KDE in v1.0.2, shown while you hold `Shift`. Until then KWin's own previews (a window dragged to an edge or the top) work as without Archtoys.
 - **GNOME:** FancyZones needs the [GNOME helper](Desktop-Support#the-gnome-helper), which follows the drag for Archtoys.
 - **X11:** works on any desktop.
