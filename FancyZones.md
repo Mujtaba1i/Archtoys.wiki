@@ -13,7 +13,7 @@ It is off until you want it: switch on **Use FancyZones** at the top of its page
 | Drop a window on a zone | Hold `Shift` while you drag the window. The zones show, the one under the pointer lights up, and letting go puts the window there. |
 | Use another layout for just this window | Drag the window to the top of the screen: the **Snap Assistant** shows a few ready layouts, drop it on a zone of any of them |
 | Move a window to the next zone | `Win` + the arrow keys (switch it on in **How it works**. Off, they do what your desktop sets.) |
-| Turn the Snap Assistant off | **How it works → Snap Assistant** (GNOME and X11). Dragging a window to the top then does nothing more. |
+| Turn the Snap Assistant off | **How it works → Snap Assistant**. Archtoys then shows nothing more while you drag. |
 | Hold another key than `Shift` | **How it works → Show the zones while holding → Change**, then press the key |
 
 | Holding `Shift` while dragging | The Snap Assistant |
@@ -47,6 +47,6 @@ The editor covers the screen you're editing, so you see the zones at their real 
 
 ## On each desktop
 
-- **KDE Plasma (Wayland):** your layouts become KWin's own tiles, so KWin does the dragging: hold `Shift` while dragging, the way KDE always has. The Snap Assistant comes to KDE in v1.0.2, shown while you hold `Shift`. Until then KWin's own previews (a window dragged to an edge or the top) work as without Archtoys.
+- **KDE Plasma (Wayland):** your layouts become KWin's own tiles, so KWin does the dragging: hold `Shift` while dragging, the way KDE always has. On KDE Plasma 6 the Snap Assistant shows while you hold `Shift` (since v1.0.2): a small tab hangs at the top of the screen, drag onto it and the layouts open there. Without `Shift` nothing of Archtoys shows, and KWin's own previews (a window dragged to an edge or the top) work as without it. Plasma 5 doesn't tell apps when `Shift` is held, so there it has none.
 - **GNOME:** FancyZones needs the [GNOME helper](Desktop-Support#the-gnome-helper), which follows the drag for Archtoys.
 - **X11:** works on any desktop.

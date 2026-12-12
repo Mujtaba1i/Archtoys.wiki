@@ -4,8 +4,6 @@ Archtoys is growing into a **PowerToys-style toolkit for Linux**, one tool at a 
 
 ## Next
 
-- [ ] **Hotkeys on X11** that react at once and keep the CPU asleep while you wait (v1.0.2)
-- [ ] **FancyZones** that wakes nothing until you drag a window (v1.0.2)
 - [ ] **Flathub**
 
 Which PowerToys feature do you miss most on Linux? [Open an issue](https://github.com/Mujtaba1i/Archtoys/issues) and say so.
@@ -14,7 +12,7 @@ Which PowerToys feature do you miss most on Linux? [Open an issue](https://githu
 
 Every release's changes are in [Releases](https://github.com/Mujtaba1i/Archtoys/releases).
 
-- **v1.0**: **FancyZones** with the Snap Assistant, and a new look: a sidebar, new fonts and icons, every page in light and dark
+- **v1.0**: **FancyZones** with the Snap Assistant (on KDE Plasma 6 too), a new look: a sidebar, new fonts and icons, every page in light and dark, and hotkeys and FancyZones that keep the CPU asleep while you wait
 - **v0.9**: **Awake**, **Image Resizer**, the APT repository for Debian and Ubuntu, the GNOME helper
 - **v0.8**: **Micro-toys**, starting with Screenshot to clipboard, and updates from inside Archtoys
 - **v0.7**: **Text Extractor**, **Screen Ruler**, the font finder
