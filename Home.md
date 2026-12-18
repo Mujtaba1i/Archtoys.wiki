@@ -21,7 +21,7 @@ The [README](https://github.com/Mujtaba1i/Archtoys#readme) is the short tour. He
 | **[Screen Ruler](Screen-Ruler)** | Measure anything on screen: a box, the space around a point, a width or a height | `Ctrl+Super+M` |
 | **[Awake](Awake)** | Keep your computer from sleeping for as long as you choose | from the tray |
 | **[FancyZones](FancyZones)** | Cut each screen into zones and drop windows into them | `Shift` while dragging, `Super+arrows` |
-| **[Micro-toys](Micro-toys)** | Small helpers: Screenshot to clipboard, and Image Resizer in your file manager's right-click menu | `Ctrl+Super+S`, right-click |
+| **[Micro-toys](Micro-toys)** | Small helpers: Screenshot to clipboard, and Image Resizer and PowerRename in your file manager's right-click menu | `Ctrl+Super+S`, right-click |
 
 ## When something's wrong
 

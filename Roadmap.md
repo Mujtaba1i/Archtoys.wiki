@@ -12,6 +12,7 @@ Which PowerToys feature do you miss most on Linux? [Open an issue](https://githu
 
 Every release's changes are in [Releases](https://github.com/Mujtaba1i/Archtoys/releases).
 
+- **v1.1**: **PowerRename**
 - **v1.0**: **FancyZones** with the Snap Assistant (on KDE Plasma 6 too), a new look: a sidebar, new fonts and icons, every page in light and dark, and hotkeys and FancyZones that keep the CPU asleep while you wait
 - **v0.9**: **Awake**, **Image Resizer**, the APT repository for Debian and Ubuntu, the GNOME helper
 - **v0.8**: **Micro-toys**, starting with Screenshot to clipboard, and updates from inside Archtoys
