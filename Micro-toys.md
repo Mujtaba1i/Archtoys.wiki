@@ -48,13 +48,13 @@ Resizing uses Lanczos, through ImageMagick. Pictures turned by the camera are tu
 
 ## PowerRename
 
-Since v1.1.0. Switch it on, on Home, and **Rename with PowerRename** shows in the right-click menu of Dolphin, Thunar, Nemo and Nautilus (under **Scripts**), for files and folders. Turning it off takes the entries away again.
+Since v1.1.0. Switch it on, on Home, and **PowerRename** shows in the right-click menu of Dolphin, Thunar, Nemo and Nautilus (under **Scripts**), for files and folders. Turning it off takes the entries away again.
 
 ![PowerRename: what to look for and what to put instead on the left, the preview of every new name on the right](https://raw.githubusercontent.com/wiki/Mujtaba1i/Archtoys/images/powerrename.png)
 
 ### Renaming
 
-1. Select the files or folders and right-click **Rename with PowerRename**.
+1. Select the files or folders and right-click **PowerRename**.
 2. Click **Search for**: **Patterns and variables** opens, with the codes beside the fields. Type what to look for, and in **Replace with** what to put there, then **Done**. The preview on the right shows every new name as you type, with the changed part in color.
 3. Untick a file in the preview to leave it out.
 4. Press **Rename** (or `Enter`).
