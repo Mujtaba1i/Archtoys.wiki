@@ -23,11 +23,13 @@ Measure anything on screen, the way it looks: a button, the gap between two boxe
 | Measure several boxes               | `Shift`-click keeps the box on the screen, then drag the next one. **Copy all** copies them all (3 at most). |
 | Move one pixel                      | The arrow keys (ten pixels with `Shift`). In Bounds they move the box.                               |
 | Fix a box in Bounds                 | Drag inside it to move it, or a corner or an edge to resize it. `Ctrl` + the arrow keys make it one pixel bigger or smaller (ten with `Shift`). |
-| Change how much a color must differ to be an edge | The scroll wheel, or the − and + buttons (**Settings → Change the tolerance with**)    |
+| Change how much a color must differ to be an edge | The scroll wheel, or the − and + buttons (**Settings → Change the tolerance with**). The `+` (or `=`) and `-` keys work either way. |
+| Always open in one mode             | **Settings → Mode when it opens**: **Last used** (at first), **Bounds**, **Spacing**, **Horizontal** or **Vertical** |
 | Measure in cm or inches             | **Settings → Units**, when your screen reports its size (most monitors do, some projectors don't)   |
+| Measure the way apps see sizes      | **Settings → Scaled pixels** (since v1.2.0, off at first). On a screen scaled to 200%, a 100 px button then measures 100 px instead of the 200 screen pixels it covers. |
 | Measure across screens              | A measure stops at the edge of the screen it's on, so it's never bigger than that screen. With more than one screen, **Settings → Across screens** lets it go on to the next one (never bigger than your screens added up). |
 | Cancel                              | `Esc`                                                                                                |
-| See older measurements              | The history on its page (sizes only, the last 500, never the screen). Delete one or all.             |
+| See older measurements              | The history on its page (sizes only, the last 500, never the screen). Click one to draw it again, with its real size on this screen ("≈ 9.5 × 2.5 cm on this screen") when the screen reports it. Delete one, or all with **Clear all** (or **Settings → Screen Ruler → History → Clear**). |
 | Measure from a terminal             | `archtoys --measure` (starts Archtoys if it isn't running)                                          |
 
 ## Credits

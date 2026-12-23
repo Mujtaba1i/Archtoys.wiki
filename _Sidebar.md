@@ -3,6 +3,7 @@
 **Getting started**
 - [Install](Install)
 - [Using Archtoys](Using-Archtoys)
+- [Settings](Settings)
 - [Updates](Updates)
 
 **The toys**
@@ -12,6 +13,8 @@
 - [Awake](Awake)
 - [FancyZones](FancyZones)
 - [Micro-toys](Micro-toys)
+  - [Image Resizer](Image-Resizer)
+  - [PowerRename](PowerRename)
 
 **Help**
 - [Desktop support](Desktop-Support)

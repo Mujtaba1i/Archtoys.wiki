@@ -24,6 +24,17 @@ On GNOME before 48 there is no shortcut portal: add your own shortcuts (see [Des
 
 The freeze frame shows one screenshot across all your monitors. If your desktop's screenshot doesn't line up with the monitors (an unusual layout or scaling), Archtoys falls back to the desktop's built-in color picker: it still picks the right color, but without the live preview. Run `archtoys` from a terminal to see why, and please **Report a problem** with that line.
 
+To choose the way of picking yourself, start Archtoys with `ARCHTOYS_PICKER`:
+
+```bash
+ARCHTOYS_PICKER=system archtoys   # Wayland: the desktop's own picker (no magnifier)
+ARCHTOYS_PICKER=freeze archtoys   # the freeze frame, on X11 too
+```
+
+## The GNOME helper says "Extensions are turned off"
+
+GNOME's extensions are switched off as a whole, so the helper can't start. Open the **Extensions** app, turn **Extensions** on at the top, then log out and in again.
+
 ## The update didn't work
 
 The dialog says why. The usual reasons:
@@ -34,13 +45,17 @@ The dialog says why. The usual reasons:
 
 **Release page** always works: download the new version from there. See [Updates](Updates).
 
-## Image Resizer isn't in the right-click menu
+## Image Resizer or PowerRename isn't in the right-click menu
 
-- Check it's on, on Home (Micro-toys).
+- Check it's on, on Home (Micro-toys). PowerRename's switch is also in **Settings → PowerRename → In the right-click menu**.
 - **Thunar** reads its menu when it starts: close every Thunar window (or run `thunar -q`) and open it again.
 - **Nautilus** puts it under **Scripts**.
-- **Dolphin** needs the file to be allowed to run: Archtoys sets that, but if you copied it yourself, run `chmod +x ~/.local/share/kio/servicemenus/archtoys-image-resizer.desktop`.
+- **Dolphin** needs the file to be allowed to run: Archtoys sets that, but if you copied it yourself, run `chmod +x ~/.local/share/kio/servicemenus/archtoys-image-resizer.desktop` (for PowerRename, `archtoys-powerrename.desktop`).
 - Turning it off and on again writes the menu entries again.
+
+## Where Archtoys keeps its settings
+
+In `~/.config/archtoys-color-picker/config.json`. A setting in it that makes no sense goes back to its default on its own, the others stay. Delete the file (with Archtoys closed) to start over with every default. Every setting is explained in [Settings](Settings).
 
 ## Something else is wrong
 
